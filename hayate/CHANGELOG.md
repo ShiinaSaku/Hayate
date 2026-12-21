@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [7.0.1](https://github.com/ShiinaSaku/Hayate/compare/hayate-v7.0.0...hayate-v7.0.1) - 2026-12-21
+
+### Other
+
+- update Cargo.toml dependencies
+
 ## [7.0.0](https://github.com/ShiinaSaku/Hayate/compare/hayate-v6.1.0...hayate-v7.0.0) - 2026-11-24
 
 ### Added
